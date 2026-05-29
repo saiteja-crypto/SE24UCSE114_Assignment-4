@@ -1,0 +1,9 @@
+Adilabad: Nirmal, Komaram Bheem 
+Nirmal: Adilabad, Nizamabad 
+Nizamabad: Nirmal, Kamareddy 
+Kamareddy: Nizamabad, Medak 
+Medak: Kamareddy, Hyderabad 
+Hyderabad: Medak, Rangareddy 
+Rangareddy: Hyderabad, Mahabubnagar 
+Mahabubnagar: Rangareddy, Nagarkurnool 
+Nagarkurnool: Mahabubnagar
